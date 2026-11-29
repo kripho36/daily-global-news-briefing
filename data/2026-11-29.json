@@ -1,0 +1,107 @@
+{
+  "title": "2026-11-29 국제 정세 브리핑",
+  "overallSummary": "아직 AI 요약 API 키가 설정되지 않아, 신뢰 가능한 원문 기사 후보 목록만 정리했습니다. GitHub Secrets에 GROQ_API_KEY를 추가하면 다음 실행부터 한국어 요약과 영향 분석이 자동 생성됩니다.",
+  "sections": [
+    {
+      "heading": "🗞️ 원문 기사 후보",
+      "items": [
+        {
+          "title": "Earthquake of 5.0 Magnitude Strikes Offshore Near Los Angeles",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/11/28/us/los-angeles-earthquake-california.html",
+          "originalTitle": "Earthquake of 5.0 Magnitude Strikes Offshore Near Los Angeles",
+          "content": "The quake struck about six miles off the coast of Manhattan Beach, Calif., according to the U.S. Geological Survey.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Thousands Remain Without Power After Thanksgiving Day Storm",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/11/28/us/thanksgiving-storm-power-outages-east-coast.html",
+          "originalTitle": "Thousands Remain Without Power After Thanksgiving Day Storm",
+          "content": "More than 50,000 customers on the East Coast were without electricity on Saturday night, days after the powerful storm toppled trees and power lines.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+          "originalTitle": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+          "content": "Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Travelers Pack Caution and Patience as They Head to Airports",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/11/28/us/travel-worries-thanksgiving-weekend.html",
+          "originalTitle": "Travelers Pack Caution and Patience as They Head to Airports",
+          "content": "On one of the busiest travel weekends of the year, passengers say they are approaching flights with wary optimism after a series of aviation problems.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
+          "originalTitle": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
+          "content": "Ahmed al-Shalh expected to perish in Sednaya prison. Abruptly released after a decade, he reveled in marriage and fatherhood but struggled to shake his ghosts.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
+          "originalTitle": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
+          "content": "Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Storm Blows Tarp Off Kennedy Center, Exposing Where Trump’s Name Was Removed",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/11/27/us/politics/kennedy-center-trump-name-tarp.html",
+          "originalTitle": "Storm Blows Tarp Off Kennedy Center, Exposing Where Trump’s Name Was Removed",
+          "content": "High winds dislodged a section of tarp obscuring the removal of the president’s name from the John F. Kennedy Center for the Performing Arts, whipping up some members of the capital.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Lured by High Salaries, Some Brazilians Were Duped Into Fighting for Russia",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html",
+          "originalTitle": "Lured by High Salaries, Some Brazilians Were Duped Into Fighting for Russia",
+          "content": "Dozens of Brazilians were sent to the front lines with little training, and the high salaries they were promised, they say, turned out to be illusory.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
+          "originalTitle": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
+          "content": "Through weeks of antigovernment unrest, hard-right activists have fought with left-wing counterparts in at least 10 towns, according to national and regional leaders.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
+          "originalTitle": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+          "content": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        }
+      ]
+    }
+  ],
+  "date": "2026-11-29",
+  "generatedAtKst": "2026. 11. 29. AM 11:44",
+  "sources": [
+    "NYT",
+    "BBC"
+  ]
+}
