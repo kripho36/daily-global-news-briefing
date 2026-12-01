@@ -1,0 +1,107 @@
+{
+  "title": "2026-12-01 국제 정세 브리핑",
+  "overallSummary": "아직 AI 요약 API 키가 설정되지 않아, 신뢰 가능한 원문 기사 후보 목록만 정리했습니다. GitHub Secrets에 GROQ_API_KEY를 추가하면 다음 실행부터 한국어 요약과 영향 분석이 자동 생성됩니다.",
+  "sections": [
+    {
+      "heading": "🗞️ 원문 기사 후보",
+      "items": [
+        {
+          "title": "Ukraine Tests Limits of Law With Strikes on Distant Russian Ships",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html",
+          "originalTitle": "Ukraine Tests Limits of Law With Strikes on Distant Russian Ships",
+          "content": "Allies have expressed concern as attacks in the Mediterranean and Baltic Seas have risked affecting European countries.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Schumer Faces Van Hollen in Fight for Senate Majority Leader",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html",
+          "originalTitle": "Schumer Faces Van Hollen in Fight for Senate Majority Leader",
+          "content": "The battle between Senators Chuck Schumer, the longtime party leader, and Chris Van Hollen, backed by progressives, has exposed Democratic divides following the midterms.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+          "originalTitle": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+          "content": "The Silicon Valley A.I. chip maker favored business as usual over U.S. policies designed to limit China, according to an examination by The New York Times.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "The Next Way to Talk to A.I. Might Be Not Talking at All",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html",
+          "originalTitle": "The Next Way to Talk to A.I. Might Be Not Talking at All",
+          "content": "A San Francisco start-up has raised $93.5 million for headphones that turn silently mouthed words into text, joining Apple in a race to make dictation silent.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Lawmakers to Grill Jensen Huang Over Affair and Diversion of Chips to China",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
+          "originalTitle": "Lawmakers to Grill Jensen Huang Over Affair and Diversion of Chips to China",
+          "content": "The Nvidia chief, who was reinstated at President Trump’s behest, faces bipartisan skepticism about whether his personal conduct risked national security.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Jackie Kennedy’s Secret French Fashion Habit",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/01/style/jackie-kennedy-french-fashion-letter.html",
+          "originalTitle": "Jackie Kennedy’s Secret French Fashion Habit",
+          "content": "A never-before-seen trove of letters reveals that during her time in the White House, Mrs. Kennedy and a friend concocted an elaborate ruse so the first lady could keep shopping in Paris.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Dueling Editorials: Frederick Douglass vs. The Times",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/01/us/frederick-douglass-henry-raymond-slavery.html",
+          "originalTitle": "Dueling Editorials: Frederick Douglass vs. The Times",
+          "content": "Nearly 10 years before the Civil War, two men argued a fundamental question of American justice. It was the New York paper’s second day.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Democrats Are Quietly Rewriting Their Climate Agenda",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/01/climate/democrats-climate-agenda-congress-states.html",
+          "originalTitle": "Democrats Are Quietly Rewriting Their Climate Agenda",
+          "content": "In the U.S. Capitol and in statehouses around the country, the party is looking for ways to advance climate initiatives without calling them that.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Is the AR-15 Too Common to Ban? This Gun Company Says Yes.",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-ar-15-semiautomatic-rifle-ban.html",
+          "originalTitle": "Is the AR-15 Too Common to Ban? This Gun Company Says Yes.",
+          "content": "The Supreme Court will hear arguments on laws banning semiautomatic rifles. A point of contention: Are they in “common use” and protected by the Second Amendment?",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Binance Executive Tied to Drug Traffickers",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/video/business/100000011292549/binance-executive-tied-to-drug-traffickers.html",
+          "originalTitle": "Binance Executive Tied to Drug Traffickers",
+          "content": "Binance kept an executive on staff for two months after an internal report raised concerns about his account’s links to illicit networks. Our investigative reporter Michael Forsythe describes his investigation with our crypto reporter David Yaffe-Bellany.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-01",
+  "generatedAtKst": "2026. 12. 1. PM 7:17",
+  "sources": [
+    "NYT",
+    "BBC"
+  ]
+}
