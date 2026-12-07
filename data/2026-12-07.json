@@ -1,0 +1,107 @@
+{
+  "title": "2026-12-07 국제 정세 브리핑",
+  "overallSummary": "아직 AI 요약 API 키가 설정되지 않아, 신뢰 가능한 원문 기사 후보 목록만 정리했습니다. GitHub Secrets에 GROQ_API_KEY를 추가하면 다음 실행부터 한국어 요약과 영향 분석이 자동 생성됩니다.",
+  "sections": [
+    {
+      "heading": "🗞️ 원문 기사 후보",
+      "items": [
+        {
+          "title": "Wall Street's new 23-hour-a-day trading kicks off in Asia",
+          "importance": 4,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Wall Street's new 23-hour-a-day trading kicks off in Asia",
+          "content": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "For American Jews, Chuck Schumer Leaves a Proud and Complex Legacy",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/06/us/chuck-schumer-american-jewish-legacy.html",
+          "originalTitle": "For American Jews, Chuck Schumer Leaves a Proud and Complex Legacy",
+          "content": "Senator Chuck Schumer, who said he will not seek re-election in 2028, was the first Jewish leader of the Senate. Other Jews, some of whom disagree with him on Israel, are now influential in the Senate and beyond.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+          "originalTitle": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+          "content": "The kingdom started the year optimistic for bumper growth and gains in diversifying beyond energy. Two wars have instead brought economic contraction and uncertainty.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Venezuela’s Delcy Rodríguez Aims to Avoid Confrontation With U.S.",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
+          "originalTitle": "Venezuela’s Delcy Rodríguez Aims to Avoid Confrontation With U.S.",
+          "content": "Delcy Rodríguez, the interim president, made clear in an interview with The Times that she wanted to avoid open confrontation with the Trump administration.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Eisenkot says he's ready to form Israeli government",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Eisenkot says he's ready to form Israeli government",
+          "content": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
+          "originalTitle": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
+          "content": "The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the capital.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+          "content": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Roscoe’s House of Chicken ’n Waffles Closes All Locations",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/06/us/roscoes-house-chicken-waffles-closes.html",
+          "originalTitle": "Roscoe’s House of Chicken ’n Waffles Closes All Locations",
+          "content": "The chain, visited by presidents and musicians, was a beacon of Black culture and a go-to for soul food in the Los Angeles area. But it was mired in a long-running bankruptcy case and ran out of time and money.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+          "content": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Will more budget airlines go bankrupt and ticket prices go up?",
+          "content": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-07",
+  "generatedAtKst": "2026. 12. 7. AM 11:56",
+  "sources": [
+    "BBC",
+    "NYT"
+  ]
+}
