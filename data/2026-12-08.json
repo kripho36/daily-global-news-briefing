@@ -1,0 +1,107 @@
+{
+  "title": "2026-12-08 국제 정세 브리핑",
+  "overallSummary": "아직 AI 요약 API 키가 설정되지 않아, 신뢰 가능한 원문 기사 후보 목록만 정리했습니다. GitHub Secrets에 GROQ_API_KEY를 추가하면 다음 실행부터 한국어 요약과 영향 분석이 자동 생성됩니다.",
+  "sections": [
+    {
+      "heading": "🗞️ 원문 기사 후보",
+      "items": [
+        {
+          "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+          "originalTitle": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
+          "content": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Retail giant Woolworths websites down after new suspected cyberattack",
+          "importance": 4,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Retail giant Woolworths websites down after new suspected cyberattack",
+          "content": "It comes days after the Australian firm said a database with the information of 14m customers was breached.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
+          "originalTitle": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
+          "content": "The lawsuit is the latest legal challenge by The Times over the unauthorized use of its news articles to develop and deploy generative A.I.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Two years after Assad, optimism gives way to realism in Syria",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Two years after Assad, optimism gives way to realism in Syria",
+          "content": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "A New Israeli Government?",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html",
+          "originalTitle": "A New Israeli Government?",
+          "content": "Gadi Eisenkot says he has formed a coalition to replace Benjamin Netanyahu, but ultra-Orthodox and Arab parties make the math tricky.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "The Far Right Could Take Power in a German State Today: What to Know",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
+          "originalTitle": "The Far Right Could Take Power in a German State Today: What to Know",
+          "content": "Lawmakers in a state in eastern Germany are expected to pick a premier from the Alternative for Germany party unless mainstream parties manage to block him.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+          "content": "Global and Ethiopian athletics bodies mourned her \"tragic death\", the cause and circumstances of which have not been confirmed.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "The Women Who Built Japan’s Economy Now Struggle to Get By",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/08/business/japan-women-pension-poverty.html",
+          "originalTitle": "The Women Who Built Japan’s Economy Now Struggle to Get By",
+          "content": "Decades of low pay have left a generation of Japanese women with meager pensions. Rising prices are making their retirement even more precarious.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "How A.I. Is Transforming Schools in China",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html",
+          "originalTitle": "How A.I. Is Transforming Schools in China",
+          "content": "Teachers in China are using A.I. to build custom shooter games and 3D models for the class. The push is part of a government mandate, even though it is unclear whether A.I. tools help or harm learning.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Australian Arrested on Suspicion of Collecting Information for China",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
+          "originalTitle": "Australian Arrested on Suspicion of Collecting Information for China",
+          "content": "The police said the 40-year-old man arrested in Sydney had assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-08",
+  "generatedAtKst": "2026. 12. 8. PM 4:20",
+  "sources": [
+    "NYT",
+    "BBC"
+  ]
+}
