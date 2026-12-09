@@ -1,0 +1,107 @@
+{
+  "title": "2026-12-09 국제 정세 브리핑",
+  "overallSummary": "아직 AI 요약 API 키가 설정되지 않아, 신뢰 가능한 원문 기사 후보 목록만 정리했습니다. GitHub Secrets에 GROQ_API_KEY를 추가하면 다음 실행부터 한국어 요약과 영향 분석이 자동 생성됩니다.",
+  "sections": [
+    {
+      "heading": "🗞️ 원문 기사 후보",
+      "items": [
+        {
+          "title": "'Sikh temple helped my mum at Christmas'",
+          "importance": 4,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr105045xno?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "'Sikh temple helped my mum at Christmas'",
+          "content": "Families in one of the most deprived areas of Warwickshire are benefiting from local goodwill.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+          "originalTitle": "Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
+          "content": "The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "A.I. Encryption Alarm Bells",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/08/world/ai-encryption-germany-aoc.html",
+          "originalTitle": "A.I. Encryption Alarm Bells",
+          "content": "It hasn’t broken the internet yet, but artificial intelligence is finding new ways to crack the math that keeps your data safe.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Ferrari boss says controversial EV was launched in wrong colour",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Ferrari boss says controversial EV was launched in wrong colour",
+          "content": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
+          "originalTitle": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
+          "content": "The trade deficit continued its recent climb, as the country imports expensive A.I. chips to feed a data center boom",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Plan for Biden Presidential Center Meets Pushback From Wilmington Library",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/biden-presidential-library-wilmington.html",
+          "originalTitle": "Plan for Biden Presidential Center Meets Pushback From Wilmington Library",
+          "content": "A day after the mayor of Wilmington, Del., announced that the former president’s library foundation had settled on the city’s public library as a site, that institution’s board expressed opposition.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html",
+          "originalTitle": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
+          "content": "President Trump reached out to members of the Federal Reserve’s Board of Governors on Saturday evening, according to people familiar with the matter.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+          "originalTitle": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+          "content": "Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials, hoping to alter Beijing’s approach to the war in Ukraine and to trade.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Solange Alexandre, Rare Woman to Lead French Resistance Unit, Dies at 104",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/08/world/solange-alexandre-dead.html",
+          "originalTitle": "Solange Alexandre, Rare Woman to Lead French Resistance Unit, Dies at 104",
+          "content": "On her old green bicycle, she rode hundreds of miles delivering documents, information and correspondence to the anti-German underground.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "content": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-09",
+  "generatedAtKst": "2026. 12. 9. PM 3:16",
+  "sources": [
+    "BBC",
+    "NYT"
+  ]
+}
