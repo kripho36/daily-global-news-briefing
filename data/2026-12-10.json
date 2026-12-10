@@ -1,0 +1,107 @@
+{
+  "title": "2026-12-10 국제 정세 브리핑",
+  "overallSummary": "아직 AI 요약 API 키가 설정되지 않아, 신뢰 가능한 원문 기사 후보 목록만 정리했습니다. GitHub Secrets에 GROQ_API_KEY를 추가하면 다음 실행부터 한국어 요약과 영향 분석이 자동 생성됩니다.",
+  "sections": [
+    {
+      "heading": "🗞️ 원문 기사 후보",
+      "items": [
+        {
+          "title": "Palms by the Palace: Royal Gardeners Remake London’s Parks for Climate Change",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/10/world/europe/london-palm-trees-parks-climate-change.html",
+          "originalTitle": "Palms by the Palace: Royal Gardeners Remake London’s Parks for Climate Change",
+          "content": "The city’s summers are now too hot for many traditional flower beds to survive. To cope, gardeners are introducing hardier exotics.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "As Ukraine War Weighs on Russians, Putin Holds Marathon Annual News Conference",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+          "originalTitle": "As Ukraine War Weighs on Russians, Putin Holds Marathon Annual News Conference",
+          "content": "President Vladimir V. Putin’s annual news conference is a centerpiece of the Kremlin’s domestic public relations effort.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+          "importance": 4,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "UK government drops JCB from event after claims it sold diggers to Russia",
+          "content": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+          "content": "Huang's conduct has led to several investigations into Nvidia's operations.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "ShinyHunters Hack of FBI Compromised Data of at Least 100,000, Lawmaker Says",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html",
+          "originalTitle": "ShinyHunters Hack of FBI Compromised Data of at Least 100,000, Lawmaker Says",
+          "content": "Representative Jamie Raskin, the top Democrat on the House Judiciary Committee, accused the F.B.I. of exhibiting “extreme negligence” with its cybersecurity.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "House Votes to Ban Sales of Chinese Cars in the U.S.",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+          "originalTitle": "House Votes to Ban Sales of Chinese Cars in the U.S.",
+          "content": "Critics warn that the protectionist legislation, which now moves to the Senate, could hinder American automakers’ ability to compete internationally.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "52 Years After She Made It, a Family Finally Eats Grandma’s Christmas Pudding",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/09/world/europe/christmas-pudding-1974-family-uk.html",
+          "originalTitle": "52 Years After She Made It, a Family Finally Eats Grandma’s Christmas Pudding",
+          "content": "Prepared in England, the dehydrated Christmas pudding was an heirloom until it was eaten last month at a gathering of relatives. “There was a bit of a tang,” one said.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Nvidia Outlines New Risks to Its Business in Filing",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
+          "originalTitle": "Nvidia Outlines New Risks to Its Business in Filing",
+          "content": "The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light” as it reviews its business.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Colombia’s President Says He Was Targeted in a Drone Attack",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+          "originalTitle": "Colombia’s President Says He Was Targeted in a Drone Attack",
+          "content": "President Abelardo De La Espriella said a drone armed with explosives had targeted his helicopter. Instead, it killed a woman blocks from the landing pad.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+          "content": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-10",
+  "generatedAtKst": "2026. 12. 10. PM 7:03",
+  "sources": [
+    "NYT",
+    "BBC"
+  ]
+}
