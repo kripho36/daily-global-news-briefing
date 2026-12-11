@@ -1,0 +1,35 @@
+{
+  "title": "2026년 12월 11일 국제 정세 브리핑",
+  "overallSummary": "오늘은 중동의 정치적 변화와 미국 내부의 사법·정치 이슈가 주목받는 날이다. 베냐민 네타냐후를 이민한 가디 아이젠코트가 이스라엘 총리로 취임하면서 지역 안보와 팔레스타인 문제에 대한 새로운 접근이 기대된다. 동시에 미국 연방대법원은 제3국 강제 추방에 대한 검토를 통해 이민 정책의 미래를 가리키는 시그널을 보냈다. 영국의 여권 유출 사건과 중국의 시진핑 주석이 미국 트럼프 대통령을 만나던 모습은 글로벌 정보보안과 외교 균형을 재조명했다. 기술 분야에서는 반도체와 우주 산업이 주목받으며, 금융·재정 분야에서는 미국 시카고의 재정 위기와 버핏의 주가 실적이 분석의 대상이 된다.",
+  "sections": [
+    {
+      "heading": "테크/IT",
+      "items": [
+        {
+          "title": "마이크로칩의 핵심이 되는 것",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html",
+          "originalTitle": "The Chips at the Center of Everything",
+          "content": "“What exactly is a microchip?”",
+          "impact": "반도체 산업의 기술적 진화와 공급망 안정성에 대한 논의가 재점화된다."
+        },
+        {
+          "title": "엘론 머스크, 유럽 우주 경쟁 격화",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/11/business/europe-space-airbus-leonardo-thales.html",
+          "originalTitle": "Elon Musk Spurs European Effort to Narrow Gaps in Global Space Race",
+          "content": "An alliance between three major firms could help strengthen Europe’s space sector, which has lagged behind those of the United States and China.",
+          "impact": "유럽 우주 산업의 경쟁력 제고와 미국·중국과의 기술 격차를 해소하려는 시도에 대한 기대가 커진다."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-11",
+  "generatedAtKst": "2026. 12. 11. PM 8:15",
+  "sources": [
+    "NYT",
+    "BBC"
+  ]
+}
