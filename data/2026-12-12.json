@@ -1,0 +1,107 @@
+{
+  "title": "2026-12-12 국제 정세 브리핑",
+  "overallSummary": "아직 AI 요약 API 키가 설정되지 않아, 신뢰 가능한 원문 기사 후보 목록만 정리했습니다. GitHub Secrets에 GROQ_API_KEY를 추가하면 다음 실행부터 한국어 요약과 영향 분석이 자동 생성됩니다.",
+  "sections": [
+    {
+      "heading": "🗞️ 원문 기사 후보",
+      "items": [
+        {
+          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+          "importance": 4,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+          "content": "A number of people are dead and hundreds injured, local officials say.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+          "originalTitle": "Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says",
+          "content": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Live Updates: Fatal Blasts at Serbian Explosives Plant Injure Hundreds",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion",
+          "originalTitle": "Live Updates: Fatal Blasts at Serbian Explosives Plant Injure Hundreds",
+          "content": "The number of deaths was undetermined in the explosions outside the capital, Belgrade, an official said. The blasts also forced evacuations and damaged houses.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "content": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Party Favor",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/12/briefing/party-favor.html",
+          "originalTitle": "Party Favor",
+          "content": "It’s holiday party season, an opportunity for revelry, for fruitcake, for awkward encounters by the baked Brie.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "content": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Canada’s National Security Shifts to Meet a Brave New World",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-defense.html",
+          "originalTitle": "Canada’s National Security Shifts to Meet a Brave New World",
+          "content": "A spy service, a turn toward Europe, and U.S. military pressure show how quickly Canada’s place in the world is changing.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Here’s the latest.",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest",
+          "originalTitle": "Here’s the latest.",
+          "content": "AI 요약을 사용하려면 GitHub Secrets에 GROQ_API_KEY를 설정하세요.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Can MAGA Survive After Trump? Sarah Huckabee Sanders Makes the Case.",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html",
+          "originalTitle": "Can MAGA Survive After Trump? Sarah Huckabee Sanders Makes the Case.",
+          "content": "The governor of Arkansas and Trump loyalist on what comes next for Republicans.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Ethel Caterham, World’s Oldest Person, Dies at 117",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
+          "originalTitle": "Ethel Caterham, World’s Oldest Person, Dies at 117",
+          "content": "Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-12",
+  "generatedAtKst": "2026. 12. 12. PM 8:37",
+  "sources": [
+    "BBC",
+    "NYT"
+  ]
+}
