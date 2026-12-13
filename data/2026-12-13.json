@@ -1,0 +1,107 @@
+{
+  "title": "2026-12-13 국제 정세 브리핑",
+  "overallSummary": "아직 AI 요약 API 키가 설정되지 않아, 신뢰 가능한 원문 기사 후보 목록만 정리했습니다. GitHub Secrets에 GROQ_API_KEY를 추가하면 다음 실행부터 한국어 요약과 영향 분석이 자동 생성됩니다.",
+  "sections": [
+    {
+      "heading": "🗞️ 원문 기사 후보",
+      "items": [
+        {
+          "title": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
+          "originalTitle": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap",
+          "content": "U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
+          "importance": 4,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
+          "content": "Charities say families with limited budgets are being creative and finding cheaper alternatives.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
+          "originalTitle": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
+          "content": "Chaya Dadon, 15, ran to save young children during the terrorist attack in Australia as bullets rained down. She is still processing the events.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "A Year After Bondi Massacre, Australia Struggles for Unity",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
+          "originalTitle": "A Year After Bondi Massacre, Australia Struggles for Unity",
+          "content": "Many had called for the country to emerge more unified after the deadly mass shooting. Those efforts remain very much a work in progress.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "What we know about the deadly Serbia factory blast",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "What we know about the deadly Serbia factory blast",
+          "content": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 11 people and injured hundreds.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Too few applying for £350 heating subsidy, says MP",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kl2xwp589o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Too few applying for £350 heating subsidy, says MP",
+          "content": "Steffan Aquarone says Norfolk County Council needs to ensure more households receive the funding.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html",
+          "originalTitle": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course",
+          "content": "The decision was part of a larger confrontation over the future of East Potomac Park, where President Trump wants to build a championship-level course.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Palace warning over Andrew bankers' North Korea links",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Palace warning over Andrew bankers' North Korea links",
+          "content": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Milwaukee Mosque Shooting: What to Know About the Suspect and Investigation",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-center-mosque.html",
+          "originalTitle": "Milwaukee Mosque Shooting: What to Know About the Suspect and Investigation",
+          "content": "One person was killed in the shooting, which the police said targeted Muslims. There has been a string of recent attacks and threats against Islamic institutions in America.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Midterms End With Republican Victories in Louisiana House Runoffs",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html",
+          "originalTitle": "Midterms End With Republican Victories in Louisiana House Runoffs",
+          "content": "Two state lawmakers, Gabe Firment and Blake Miguez, fought off Democratic challengers in districts that were heavily Republican.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-13",
+  "generatedAtKst": "2026. 12. 13. PM 6:21",
+  "sources": [
+    "NYT",
+    "BBC"
+  ]
+}
