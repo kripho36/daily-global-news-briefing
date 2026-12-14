@@ -1,0 +1,26 @@
+{
+  "title": "2026년 12월 14일 국제 정세 뉴스 브리핑",
+  "overallSummary": "오늘은 중국 가산성에서 발생한 5.4 규모 지진으로 인한 인명 피해와 인프라 붕괴, 영국 총리 버냅의 러시아와의 G20 회의에서의 비난 선언, 유럽과 중국 간 무역 긴장 완화 주장, 세르비아 폭발 사고의 사망자 증가, 인도 화력 매장 사고 및 IT 시스템 장애 등 다양한 사건이 국제 정세에 큰 파장을 일으켰다. 동시에 AI 기술의 이해 부족과 국제기구의 AI 안전 규제 발표 등 기술·정치·경제적 이슈가 복합적으로 얽혀 있다.",
+  "sections": [
+    {
+      "heading": "경제·금융",
+      "items": [
+        {
+          "title": "BP, 북해 석유·가스 산업 탈출 발표",
+          "originalTitle": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+          "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "importance": 3,
+          "impact": "브리티시 석유 기업의 북해에서의 퇴출은 영국 에너지 전략에 대한 재고를 촉발하며, 지역 경제와 에너지 시장에 변동을 예고한다.",
+          "content": "BP는 60년간 북해에서 활동해 온 석유·가스 사업을 3억 6천만 파운드 규모로 매각, 북해에서 완전히 퇴출한다는 계약을 체결했다. 이는 영국의 에너지 전략과 지역 경제에 영향을 미칠 전망이다."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-14",
+  "generatedAtKst": "2026. 12. 14. PM 6:45",
+  "sources": [
+    "BBC",
+    "NYT"
+  ]
+}
