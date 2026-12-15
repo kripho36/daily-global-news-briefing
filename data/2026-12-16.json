@@ -1,0 +1,107 @@
+{
+  "title": "2026-12-16 국제 정세 브리핑",
+  "overallSummary": "아직 AI 요약 API 키가 설정되지 않아, 신뢰 가능한 원문 기사 후보 목록만 정리했습니다. GitHub Secrets에 GROQ_API_KEY를 추가하면 다음 실행부터 한국어 요약과 영향 분석이 자동 생성됩니다.",
+  "sections": [
+    {
+      "heading": "🗞️ 원문 기사 후보",
+      "items": [
+        {
+          "title": "Plane Collision at JFK Airport Leaves at Least 3 Injured",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
+          "originalTitle": "Plane Collision at JFK Airport Leaves at Least 3 Injured",
+          "content": "The tails of two planes struck each other on a terminal ramp at John F. Kennedy International Airport on Tuesday, officials said. The injuries were not life-threatening.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "G20 Live Updates: Energy and A.I. at Center of Summit’s Final Day",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+          "originalTitle": "G20 Live Updates: Energy and A.I. at Center of Summit’s Final Day",
+          "content": "Some officials at the summit have expressed concerns about the conflict in the Middle East and its effect on fuel prices. President Trump is set to end the two-day event by dining with China’s leader, Xi Jinping.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Here’s the latest.",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit/heres-the-latest",
+          "originalTitle": "Here’s the latest.",
+          "content": "AI 요약을 사용하려면 GitHub Secrets에 GROQ_API_KEY를 설정하세요.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html",
+          "originalTitle": "They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’",
+          "content": "Some college tech prodigies, lured by the A.I. boom, are putting jobs over education — but still feel uneasy enough to hedge their bets.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "The U.S. Has the Chips but China Controls the Robots",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
+          "originalTitle": "The U.S. Has the Chips but China Controls the Robots",
+          "content": "In a world in which supply chains are being weaponized, countries are looking for the next technological choke points that they can control.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Trump and Modi Make a Show of Camaraderie After 2 Tense Years",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/15/us/modi-trump-trade-deal-g20-india.html",
+          "originalTitle": "Trump and Modi Make a Show of Camaraderie After 2 Tense Years",
+          "content": "President Trump and Prime Minister Narendra Modi of India announced a resolution to lengthy trade negotiations at the G20 summit.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Rev. Jeff Hood Fights for Death Row Inmates, But Some Say He Hurts the Cause",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/15/us/jeff-hood-death-penalty-executions.html",
+          "originalTitle": "Rev. Jeff Hood Fights for Death Row Inmates, But Some Say He Hurts the Cause",
+          "content": "Rev. Jeff Hood has attended 17 executions as part of his advocacy against the death penalty. But his stances are too extreme even for some on his side of the issue.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Video Shows Moments Before Fatal Border Agent Shooting in San Francisco",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/14/us/san-francisco-road-rage-federal-agent.html",
+          "originalTitle": "Video Shows Moments Before Fatal Border Agent Shooting in San Francisco",
+          "content": "A clip obtained by The San Francisco Chronicle appears to show Olivia Kim Quinn hitting the off-duty federal agent’s car just before she is killed. No arrests have been made.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+          "originalTitle": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
+          "content": "A government decree freed hundreds of detainees ahead of Christmas, but rights advocates warn that the state’s repressive system remains intact.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "content": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-16",
+  "generatedAtKst": "2026. 12. 16. AM 12:51",
+  "sources": [
+    "NYT",
+    "BBC"
+  ]
+}
