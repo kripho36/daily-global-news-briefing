@@ -6,39 +6,84 @@
       "heading": "🗞️ 원문 기사 후보",
       "items": [
         {
-          "title": "Plane Collision at JFK Airport Leaves at Least 3 Injured",
+          "title": "UK inflation rate remains at 3.6%",
           "importance": 4,
-          "source": "NYT",
-          "url": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
-          "originalTitle": "Plane Collision at JFK Airport Leaves at Least 3 Injured",
-          "content": "The tails of two planes struck each other on a terminal ramp at John F. Kennedy International Airport on Tuesday, officials said. The injuries were not life-threatening.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "UK inflation rate remains at 3.6%",
+          "content": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
           "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
         },
         {
-          "title": "G20 Live Updates: Energy and A.I. at Center of Summit’s Final Day",
+          "title": "Government to propose £150 fee on all households to fund BBC",
+          "importance": 4,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Government to propose £150 fee on all households to fund BBC",
+          "content": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Trump Ends G20 Summit With Criticism of Zelensky and Dinner With Xi",
           "importance": 4,
           "source": "NYT",
           "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-          "originalTitle": "G20 Live Updates: Energy and A.I. at Center of Summit’s Final Day",
-          "content": "Some officials at the summit have expressed concerns about the conflict in the Middle East and its effect on fuel prices. President Trump is set to end the two-day event by dining with China’s leader, Xi Jinping.",
+          "originalTitle": "Trump Ends G20 Summit With Criticism of Zelensky and Dinner With Xi",
+          "content": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader.",
           "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
         },
         {
-          "title": "Here’s the latest.",
-          "importance": 4,
-          "source": "NYT",
-          "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit/heres-the-latest",
-          "originalTitle": "Here’s the latest.",
-          "content": "AI 요약을 사용하려면 GitHub Secrets에 GROQ_API_KEY를 설정하세요.",
-          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
-        },
-        {
-          "title": "They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’",
+          "title": "China’s Glowing Review of the Trump-Xi Dinner Masks a Complicated Reality",
           "importance": 3,
           "source": "NYT",
-          "url": "https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html",
-          "originalTitle": "They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’",
-          "content": "Some college tech prodigies, lured by the A.I. boom, are putting jobs over education — but still feel uneasy enough to hedge their bets.",
+          "url": "https://www.nytimes.com/2026/12/16/us/china-trump-xi-dinner-g20.html",
+          "originalTitle": "China’s Glowing Review of the Trump-Xi Dinner Masks a Complicated Reality",
+          "content": "Beijing’s statement lauded the relationship between the leaders and did not mention A.I. or chip sales. The White House has not released its own read-out of the dinner.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "F.B.I. Is Investigating Tasering of 70-Year-Old Woman in Oklahoma",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/15/us/70-year-old-woman-tased-oklahoma-fbi-investigation.html",
+          "originalTitle": "F.B.I. Is Investigating Tasering of 70-Year-Old Woman in Oklahoma",
+          "content": "Turmoil over the stop of Linda Mattox, seen repeatedly shot with a Taser by an officer in Howe, Okla., led to the mass resignation of the town’s four-member police department.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Tesco plans grocery deliveries by drone",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Tesco plans grocery deliveries by drone",
+          "content": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Australian retail giant Woolworths says hacked websites will be down until next year",
+          "content": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "'December is our harvest' - the traders making hay at the busiest time of year",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "'December is our harvest' - the traders making hay at the busiest time of year",
+          "content": "Rising household bills have put more pressure on the cost of living, so are shoppers in Northern Ireland spending less?",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Stolen Nvidia Chips Worth $200 Million Are Recovered in California",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html",
+          "originalTitle": "Stolen Nvidia Chips Worth $200 Million Are Recovered in California",
+          "content": "The chips were stored in two tractor-trailers, the police said, describing the heist as the work of a sophisticated criminal syndicate.",
           "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
         },
         {
@@ -49,59 +94,14 @@
           "originalTitle": "The U.S. Has the Chips but China Controls the Robots",
           "content": "In a world in which supply chains are being weaponized, countries are looking for the next technological choke points that they can control.",
           "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
-        },
-        {
-          "title": "Trump and Modi Make a Show of Camaraderie After 2 Tense Years",
-          "importance": 3,
-          "source": "NYT",
-          "url": "https://www.nytimes.com/2026/12/15/us/modi-trump-trade-deal-g20-india.html",
-          "originalTitle": "Trump and Modi Make a Show of Camaraderie After 2 Tense Years",
-          "content": "President Trump and Prime Minister Narendra Modi of India announced a resolution to lengthy trade negotiations at the G20 summit.",
-          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
-        },
-        {
-          "title": "Rev. Jeff Hood Fights for Death Row Inmates, But Some Say He Hurts the Cause",
-          "importance": 3,
-          "source": "NYT",
-          "url": "https://www.nytimes.com/2026/12/15/us/jeff-hood-death-penalty-executions.html",
-          "originalTitle": "Rev. Jeff Hood Fights for Death Row Inmates, But Some Say He Hurts the Cause",
-          "content": "Rev. Jeff Hood has attended 17 executions as part of his advocacy against the death penalty. But his stances are too extreme even for some on his side of the issue.",
-          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
-        },
-        {
-          "title": "Video Shows Moments Before Fatal Border Agent Shooting in San Francisco",
-          "importance": 3,
-          "source": "NYT",
-          "url": "https://www.nytimes.com/2026/12/14/us/san-francisco-road-rage-federal-agent.html",
-          "originalTitle": "Video Shows Moments Before Fatal Border Agent Shooting in San Francisco",
-          "content": "A clip obtained by The San Francisco Chronicle appears to show Olivia Kim Quinn hitting the off-duty federal agent’s car just before she is killed. No arrests have been made.",
-          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
-        },
-        {
-          "title": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
-          "importance": 3,
-          "source": "NYT",
-          "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
-          "originalTitle": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
-          "content": "A government decree freed hundreds of detainees ahead of Christmas, but rights advocates warn that the state’s repressive system remains intact.",
-          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
-        },
-        {
-          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "importance": 3,
-          "source": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "content": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
         }
       ]
     }
   ],
   "date": "2026-12-16",
-  "generatedAtKst": "2026. 12. 16. AM 12:51",
+  "generatedAtKst": "2026. 12. 16. PM 6:39",
   "sources": [
-    "NYT",
-    "BBC"
+    "BBC",
+    "NYT"
   ]
 }
