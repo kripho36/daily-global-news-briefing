@@ -1,0 +1,107 @@
+{
+  "title": "2026-12-17 국제 정세 브리핑",
+  "overallSummary": "아직 AI 요약 API 키가 설정되지 않아, 신뢰 가능한 원문 기사 후보 목록만 정리했습니다. GitHub Secrets에 GROQ_API_KEY를 추가하면 다음 실행부터 한국어 요약과 영향 분석이 자동 생성됩니다.",
+  "sections": [
+    {
+      "heading": "🗞️ 원문 기사 후보",
+      "items": [
+        {
+          "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+          "importance": 4,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+          "content": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+          "importance": 4,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+          "content": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Young Africans hired to play video games for Chinese players",
+          "importance": 4,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Young Africans hired to play video games for Chinese players",
+          "content": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+          "content": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+          "originalTitle": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+          "content": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+          "content": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+          "content": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Restaurants and Diners in Limbo Tonight as Online Reservation System Goes Dark",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
+          "originalTitle": "Restaurants and Diners in Limbo Tonight as Online Reservation System Goes Dark",
+          "content": "The dining world was scrambling for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Newsom Vows to Commute 166 Death Sentences After Court Setback",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/16/us/newsom-death-row-commutations.html",
+          "originalTitle": "Newsom Vows to Commute 166 Death Sentences After Court Setback",
+          "content": "The governor wants to clear all death row sentences in California, which set off an unprecedented legal battle. He said he would move ahead with commutations that don’t require court approval.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+          "content": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-17",
+  "generatedAtKst": "2026. 12. 17. AM 10:58",
+  "sources": [
+    "BBC",
+    "NYT"
+  ]
+}
