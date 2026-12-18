@@ -1,0 +1,35 @@
+{
+  "title": "2026년 12월 18일 국제 정세 뉴스 브리핑",
+  "overallSummary": "오늘 미국의 정치적 파열이 눈에 띄었고, 트럼프 행정부 내부 충돌과 국회와의 대립이 격화됐다. 동시에 기술 분야에서는 AI 기반 해킹이 증가하면서 보안 위협이 확대되고 있다. 아프리카의 에볼라 확산과 나이지리아의 종교 갈등은 인도주의적 위기를 심화시키고, 미국 이민 통계는 역사적 감소를 기록해 인구 구조 변화가 예상된다. 미국 내에서는 기업과 정치가 겹치는 갈등이 이어지며, 글로벌 경제와 안보 환경에도 영향을 미친다.",
+  "sections": [
+    {
+      "heading": "미국 정세",
+      "items": [
+        {
+          "title": "국회가 트럼프의 에펠린트 법안 거부를 무시하고 제정",
+          "importance": 5,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/17/us/politics/trump’s-grip-on-g-o-p-seems-to-break-as-republicans-override-epstein-bill-veto-and-grill-lutnick",
+          "originalTitle": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
+          "content": "지난주 국회는 트럼프 대통령의 거부권을 무시하고 에펠린트 법안을 통과시켰다. 이로써 민주당과 보수 진영 내에서 트럼프의 영향력이 급격히 줄었으며, 보수 정당 내부의 분열이 가속화되었다. 이번 결정은 미국 정치의 균형을 재편하고, 트럼프 행정부에 대한 대중의 신뢰도를 떨어뜨릴 전망이다.",
+          "impact": "정치적 파열과 보수 진영 내부 갈등 심화"
+        },
+        {
+          "title": "트럼프 상무 장관 루트닉, Nvidia와 중국 판매에 대한 비판에 직면",
+          "importance": 5,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-obfuscates-over-ways-megaspeed-was-blocked-from-chips",
+          "originalTitle": "Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips",
+          "content": "상무 장관 Howard Lutnick는 상원에서 Nvidia 칩의 중국 수출에 대한 의혹과 관련해 심문을 받았다. 그는 미국 내 기술 보안 강화와 무역 규제에 대한 방어를 주장했으나, 상원 의원들의 강경한 질문에 부정적인 반응을 보였다. 이 사건은 미중 기술 전쟁의 한 단면을 보여주며, 미국 정부의 기술 정책에 대한 신뢰를 흔들고 있다.",
+          "impact": "미중 기술 무역 갈등 심화와 미국 기술 정책에 대한 신뢰 저하"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-18",
+  "generatedAtKst": "2026. 12. 18. AM 10:05",
+  "sources": [
+    "NYT",
+    "BBC"
+  ]
+}
