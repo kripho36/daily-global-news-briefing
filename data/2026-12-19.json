@@ -1,0 +1,49 @@
+{
+  "title": "한국시간 2026-12-19 오전 7시 국제 정세 브리핑",
+  "overallSummary": "오늘 미국과 러시아·우크라이나 사이의 긴장이 고조되면서 세계 무대에 큰 충격이 가해졌습니다. 미국은 트럼프 행정부 하에 AI 및 반도체 산업을 대상으로 한 무역 차단 조치를 확대했고, 동시에 국회와 연방준비제도는 대형은행 규제와 기술 수출 통제에 관한 정책을 검토했습니다. 이와 함께 북한과의 대화 가능성이 재점화되면서 한반도 평화 전망이 재조명되고 있습니다. 전반적으로 미국 내 정치와 경제 정책, 국제 안보가 상호 연결된 상황이 이어지고 있습니다.",
+  "sections": [
+    {
+      "heading": "미국 정세",
+      "items": [
+        {
+          "title": "트럼프, 내년 초 김정은과 만날 것 발표",
+          "importance": 5,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html",
+          "originalTitle": "Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’",
+          "content": "트럼프 대통령은 미국과 남한이 방위비를 증가시키지 않는다면 미군을 철수할 것이라는 조건과 함께 김정은과의 면회를 내년 초에 진행할 것이라고 선언했다. 이는 한반도 긴장을 완화할 가능성을 제시하면서도 미국의 군사적 입지와 남한의 방위 의무에 대한 논란을 불러일으키고 있다.",
+          "impact": "한반도 지역의 군사적 긴장이 재점화되었으며, 미국과 남한 간의 방위비 분담 논쟁이 심화될 전망이다."
+        },
+        {
+          "title": "연방준비제도, 대형 은행 자본 요건 완화안 통과",
+          "importance": 5,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
+          "originalTitle": "Fed Vote on Bank Rules Shows Trump’s Influence",
+          "content": "연방준비제도는 대형 은행의 자본 요건을 완화하는 결정을 내렸다. 이로 인해 미국 금융시장은 단기적으로 안정성을 높일 수 있으나, 행정부가 규제에 영향력을 행사한다는 비판이 제기되고 있다.",
+          "impact": "대형 은행들의 자본 비율이 낮아지면서 단기적 수익성이 상승하지만, 장기적 금융시스템 안정성에 대한 우려가 증대된다."
+        }
+      ]
+    },
+    {
+      "heading": "정치",
+      "items": [
+        {
+          "title": "미국 상원, 중국으로 유출된 첨단 반도체에 대한 인텔리전스 보고서 요구",
+          "importance": 5,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html",
+          "originalTitle": "Senate Panel Demands Intelligence Reports on Chip Diversion to China",
+          "content": "워마너 상원의원과 컵튼 상원의원은 지난 7년간의 기록을 요구하며, 첨단 Nvidia 칩이 중국으로 유출된 경로를 규명하려 하고 있다. 이 조사는 미국 반도체 산업의 보안과 외교 정책에 중대한 영향을 미칠 것으로 보인다.",
+          "impact": "미국-중국 간 기술전쟁이 한 단계 진화할 가능성이 있으며, 반도체 공급망에 대한 재검토가 가속화될 전망이다."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-19",
+  "generatedAtKst": "2026. 12. 19. AM 9:57",
+  "sources": [
+    "NYT",
+    "BBC"
+  ]
+}
