@@ -1,0 +1,107 @@
+{
+  "title": "2026-12-21 국제 정세 브리핑",
+  "overallSummary": "아직 AI 요약 API 키가 설정되지 않아, 신뢰 가능한 원문 기사 후보 목록만 정리했습니다. GitHub Secrets에 GROQ_API_KEY를 추가하면 다음 실행부터 한국어 요약과 영향 분석이 자동 생성됩니다.",
+  "sections": [
+    {
+      "heading": "🗞️ 원문 기사 후보",
+      "items": [
+        {
+          "title": "After Long Standstill, Federal Election Commission Can Resume Its Work",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html",
+          "originalTitle": "After Long Standstill, Federal Election Commission Can Resume Its Work",
+          "content": "The Senate confirmed two new Federal Election Commission members, restoring the agency’s quorum after nearly 20 months without one. But it could still face gridlock.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Senate Declines to Vote on Trump Nominee Under Fire Over Pregnancy Law",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/20/us/senate-trump-nominee-eeoc-zandi.html",
+          "originalTitle": "Senate Declines to Vote on Trump Nominee Under Fire Over Pregnancy Law",
+          "content": "Matthew Zandi, nominated to an Equal Employment Opportunity Commission, had declined to say in written remarks whether it was illegal to fire workers for becoming pregnant.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
+          "originalTitle": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
+          "content": "There are about 30 million video gamers in Iran and prior versions of the top-selling game have been popular with Iranians, despite restrictions.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "JD Vance Heckled at Turning Point Conference",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/video/us/politics/100000011349226/jd-vance-heckled-at-turning-point-conference.html",
+          "originalTitle": "JD Vance Heckled at Turning Point Conference",
+          "content": "A year after Charlie Kirk’s widow endorsed him for president at Turning Point’s AmericaFest, Vice President JD Vance was met with hecklers and mixed reactions at the event. Our political correspondent Emily Davies was in attendance.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "content": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html",
+          "originalTitle": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming",
+          "content": "At Turning Point USA’s annual festival, the former Trump White House aide John McEntee created a stir, and far-right activists heckling the vice president later chanted his name.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+          "originalTitle": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+          "content": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
+          "originalTitle": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
+          "content": "Gov. Kathy Hochul of New York became the first governor to block a measure that has been enacted by 10 states and the District of Columbia.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "A Deadly Virus Nears a Megacity",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html",
+          "originalTitle": "A Deadly Virus Nears a Megacity",
+          "content": "Militia violence, fear and fleeing medics have crippled the Ebola response in eastern Congo. Now, the virus has reached a busy trade route to 17 million people in the capital.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
+          "originalTitle": "Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.",
+          "content": "Vice President JD Vance’s appearance at an annual gathering put a spotlight on some of the hurdles he faces as he considers whether to run for president.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-21",
+  "generatedAtKst": "2026. 12. 21. AM 9:50",
+  "sources": [
+    "NYT",
+    "BBC"
+  ]
+}
