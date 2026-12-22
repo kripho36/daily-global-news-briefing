@@ -1,0 +1,107 @@
+{
+  "title": "2026-12-22 국제 정세 브리핑",
+  "overallSummary": "아직 AI 요약 API 키가 설정되지 않아, 신뢰 가능한 원문 기사 후보 목록만 정리했습니다. GitHub Secrets에 GROQ_API_KEY를 추가하면 다음 실행부터 한국어 요약과 영향 분석이 자동 생성됩니다.",
+  "sections": [
+    {
+      "heading": "🗞️ 원문 기사 후보",
+      "items": [
+        {
+          "title": "US passes bill to ban prediction market bets on death and war",
+          "importance": 4,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "US passes bill to ban prediction market bets on death and war",
+          "content": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
+          "originalTitle": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
+          "content": "One patient has died and two other cases of Middle East Respiratory Syndrome, which can cause severe pneumonia, have been reported. Extensive contact tracing is underway.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
+          "originalTitle": "A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers",
+          "content": "Many workers remain missing after what is already India’s deadliest mine explosion in decades. Miners told The New York Times they had warned their bosses about dangerous conditions.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Bill Gothard, Evangelical Leader Accused of Sexual Misconduct, Dies at 92",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/21/us/bill-gothard-dead.html",
+          "originalTitle": "Bill Gothard, Evangelical Leader Accused of Sexual Misconduct, Dies at 92",
+          "content": "A force in the home-schooling movement, he influenced millions, including the Duggar reality-TV family. He resigned after dozens of women alleged he had abused them.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "content": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html",
+          "originalTitle": "President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.",
+          "content": "In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
+          "originalTitle": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
+          "content": "A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "U.S.C. Must Pay $25 Million After U.S. News Rankings Manipulation",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/21/us/usc-us-news-rankings-manipulation.html",
+          "originalTitle": "U.S.C. Must Pay $25 Million After U.S. News Rankings Manipulation",
+          "content": "A jury awarded the sum to former students of the University of Southern California’s education school, which was accused of trying to inflate its worth by submitting false rankings data.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "'They could end up being your boss': The risks and rewards of workplace romances",
+          "content": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Trump’s Immigration Push Is ‘Crushing’ U.S. Attorneys’ Offices",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/21/us/trump-immigration-doj-justice-department.html",
+          "originalTitle": "Trump’s Immigration Push Is ‘Crushing’ U.S. Attorneys’ Offices",
+          "content": "An overwhelming caseload. Legal gridlock. A shift from traditional crime-fighting. The cost of President Trump’s mass deportation campaign is now coming into focus.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-22",
+  "generatedAtKst": "2026. 12. 22. AM 11:57",
+  "sources": [
+    "BBC",
+    "NYT"
+  ]
+}
