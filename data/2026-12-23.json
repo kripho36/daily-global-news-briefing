@@ -1,0 +1,107 @@
+{
+  "title": "2026-12-23 국제 정세 브리핑",
+  "overallSummary": "아직 AI 요약 API 키가 설정되지 않아, 신뢰 가능한 원문 기사 후보 목록만 정리했습니다. GitHub Secrets에 GROQ_API_KEY를 추가하면 다음 실행부터 한국어 요약과 영향 분석이 자동 생성됩니다.",
+  "sections": [
+    {
+      "heading": "🗞️ 원문 기사 후보",
+      "items": [
+        {
+          "title": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
+          "originalTitle": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
+          "content": "President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law. Democrats are looking for ways to block the deal.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
+          "originalTitle": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+          "content": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html",
+          "originalTitle": "Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government",
+          "content": "Mr. Lewandowski displayed the badge in an effort to access a D.C. hotel room where Kristi Noem, the former secretary of homeland security, was staying, according to people with knowledge of an internal investigation.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+          "originalTitle": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
+          "content": "President Trump and Prime Minister Gadi Eisenkot of Israel projected a united front after their first meeting, with the president warning that Tehran would face consequences if it did not “behave.”",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
+          "originalTitle": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+          "content": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Trump confirms deal to sell historic property near White House to his library foundation",
+          "content": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "ICE Fires Rookie Officer Who Fatally Shot Colombian Motorist in Maine",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/22/us/ice-david-brouillette-maine-shooting.html",
+          "originalTitle": "ICE Fires Rookie Officer Who Fatally Shot Colombian Motorist in Maine",
+          "content": "David Brouillette had come under intense scrutiny amid revelations of his troubling work history and past complaints of domestic violence and abuse.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Here’s the latest.",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/live/2026/12/22/us/trump-eisenkot-israel/heres-the-latest",
+          "originalTitle": "Here’s the latest.",
+          "content": "AI 요약을 사용하려면 GitHub Secrets에 GROQ_API_KEY를 설정하세요.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Why TV prices are beating inflation",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Why TV prices are beating inflation",
+          "content": "When most things are getting more expensive, televisions have become better value. Why is that?",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Kansas Governor Pardons Mexican-Born Mayor Who Voted as a Noncitizen",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/22/us/former-kansas-mayor-pardon.html",
+          "originalTitle": "Kansas Governor Pardons Mexican-Born Mayor Who Voted as a Noncitizen",
+          "content": "Joe Ceballos had pleaded guilty to disorderly election conduct and was given no jail time, but then was detained by ICE. His immigration case is pending.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-23",
+  "generatedAtKst": "2026. 12. 23. AM 10:52",
+  "sources": [
+    "NYT",
+    "BBC"
+  ]
+}
