@@ -1,0 +1,107 @@
+{
+  "title": "2026-12-25 국제 정세 브리핑",
+  "overallSummary": "아직 AI 요약 API 키가 설정되지 않아, 신뢰 가능한 원문 기사 후보 목록만 정리했습니다. GitHub Secrets에 GROQ_API_KEY를 추가하면 다음 실행부터 한국어 요약과 영향 분석이 자동 생성됩니다.",
+  "sections": [
+    {
+      "heading": "🗞️ 원문 기사 후보",
+      "items": [
+        {
+          "title": "Pope Calls for Peace During Christmas Eve Mass",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html",
+          "originalTitle": "Pope Calls for Peace During Christmas Eve Mass",
+          "content": "Pope Leo XIV addressed the faithful at St. Peter’s Basilica and expressed hope that the “peace of Christmas” could spread across the world.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+          "importance": 4,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Christmas Eve storm bring flight chaos and flood warnings to US",
+          "content": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Australian mainland set for first white Christmas in 20 years",
+          "importance": 4,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Australian mainland set for first white Christmas in 20 years",
+          "content": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+          "originalTitle": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
+          "content": "President Trump, who has said that the bipartisan legislation could lead to a trade war, told reporters on Thursday that he would sign the measure.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Judge Orders ICE to Stop Hiding Detainees’ Locations",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html",
+          "originalTitle": "Judge Orders ICE to Stop Hiding Detainees’ Locations",
+          "content": "Lawyers for the detainees said the Trump administration’s practice made it difficult for them to find their clients and bring their cases to court.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+          "originalTitle": "How Trump Found a U.N. Partner for His Deportation Campaign",
+          "content": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Where's Santa? Trump answers kids' calls to Norad tracker",
+          "content": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+          "content": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Paul McGuinness Has Died. He Made U2 a Rock Colossus.",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/22/arts/music/paul-mcguinness-dead.html",
+          "originalTitle": "Paul McGuinness Has Died. He Made U2 a Rock Colossus.",
+          "content": "As the band’s manager, he negotiated unusual, artist-friendly deals that helped turn the stadium-rattling group into a global enterprise.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
+          "originalTitle": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
+          "content": "Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-25",
+  "generatedAtKst": "2026. 12. 25. AM 10:59",
+  "sources": [
+    "NYT",
+    "BBC"
+  ]
+}
