@@ -1,0 +1,107 @@
+{
+  "title": "2026-12-27 국제 정세 브리핑",
+  "overallSummary": "아직 AI 요약 API 키가 설정되지 않아, 신뢰 가능한 원문 기사 후보 목록만 정리했습니다. GitHub Secrets에 GROQ_API_KEY를 추가하면 다음 실행부터 한국어 요약과 영향 분석이 자동 생성됩니다.",
+  "sections": [
+    {
+      "heading": "🗞️ 원문 기사 후보",
+      "items": [
+        {
+          "title": "Mother and 3 Children Killed in Murder-Suicide Attempt in Florida",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/26/us/mother-children-killed-murder-suicide-florida.html",
+          "originalTitle": "Mother and 3 Children Killed in Murder-Suicide Attempt in Florida",
+          "content": "The slayings, which occurred the day after Christmas, marked the second time in five weeks that three children were killed by an adult in a Florida residence.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+          "originalTitle": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+          "content": "X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Scores reported injured as Pro-Netanyahu protesters clash with Israeli police",
+          "importance": 4,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Scores reported injured as Pro-Netanyahu protesters clash with Israeli police",
+          "content": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Hezbollah's top military commander targeted in air strike, Israel says",
+          "content": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+          "content": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+          "originalTitle": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+          "content": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+          "content": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Korean food is having a global moment - but is struggling at home",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Korean food is having a global moment - but is struggling at home",
+          "content": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Beirut suspends all flights as protests block roads again after Christmas pause",
+          "content": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+          "originalTitle": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+          "content": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-27",
+  "generatedAtKst": "2026. 12. 27. AM 10:06",
+  "sources": [
+    "NYT",
+    "BBC"
+  ]
+}
