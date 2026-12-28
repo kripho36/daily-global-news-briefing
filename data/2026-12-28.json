@@ -1,0 +1,107 @@
+{
+  "title": "2026-12-28 국제 정세 브리핑",
+  "overallSummary": "아직 AI 요약 API 키가 설정되지 않아, 신뢰 가능한 원문 기사 후보 목록만 정리했습니다. GitHub Secrets에 GROQ_API_KEY를 추가하면 다음 실행부터 한국어 요약과 영향 분석이 자동 생성됩니다.",
+  "sections": [
+    {
+      "heading": "🗞️ 원문 기사 후보",
+      "items": [
+        {
+          "title": "Lawmakers Warn Trump Against Military Action in Cuba",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
+          "originalTitle": "Lawmakers Warn Trump Against Military Action in Cuba",
+          "content": "As the United States toils to find a way out of its war with Iran, Democrats and some Republicans say Cuba poses no immediate threat.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Donald Trump Jr. Says It Was ‘Hard to Campaign’ in 2026, Citing Iran War",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/27/us/politics/donald-trump-jr-iran-war.html",
+          "originalTitle": "Donald Trump Jr. Says It Was ‘Hard to Campaign’ in 2026, Citing Iran War",
+          "content": "Speaking on “The Charlie Kirk Show,” the president’s son echoed JD Vance’s criticism of the Iran war while defending much of his father’s broader agenda.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Trump Says He Will Not Sign A.I. Chip Bill",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
+          "originalTitle": "Trump Says He Will Not Sign A.I. Chip Bill",
+          "content": "The legislation, which was approved by an overwhelming bipartisan majority, is expected to become law without the president’s signature.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html",
+          "originalTitle": "An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader",
+          "content": "The 15-year-old girl’s body was found in a canyon the day after she disappeared in 1970. Last week, a 75-year-old man was arrested in connection with her death.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "You don't need a receipt - your rights to return Christmas presents",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "You don't need a receipt - your rights to return Christmas presents",
+          "content": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
+          "originalTitle": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
+          "content": "The joint letter from early December sought to cut out intermediaries and move beyond the “status quo of neither peace nor war,” U.S. officials said.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Indian courts have more than 50 million pending cases - can AI help?",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Indian courts have more than 50 million pending cases - can AI help?",
+          "content": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "content": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+          "content": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
+          "originalTitle": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
+          "content": "President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-28",
+  "generatedAtKst": "2026. 12. 28. AM 10:50",
+  "sources": [
+    "NYT",
+    "BBC"
+  ]
+}
