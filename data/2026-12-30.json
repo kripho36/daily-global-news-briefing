@@ -1,0 +1,107 @@
+{
+  "title": "2026-12-30 국제 정세 브리핑",
+  "overallSummary": "아직 AI 요약 API 키가 설정되지 않아, 신뢰 가능한 원문 기사 후보 목록만 정리했습니다. GitHub Secrets에 GROQ_API_KEY를 추가하면 다음 실행부터 한국어 요약과 영향 분석이 자동 생성됩니다.",
+  "sections": [
+    {
+      "heading": "🗞️ 원문 기사 후보",
+      "items": [
+        {
+          "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+          "originalTitle": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
+          "content": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "He Was Injured in the Cuba Strike. He’s Feeling Better Now",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html",
+          "originalTitle": "He Was Injured in the Cuba Strike. He’s Feeling Better Now",
+          "content": "The man, Armando Iznaga Pérez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and hospitalized for a day.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "importance": 4,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Google says cutting-edge AI code stolen in Christmas hack",
+          "content": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+          "content": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Here’s the latest.",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
+          "originalTitle": "Here’s the latest.",
+          "content": "President Trump faces criticism of the U.S. strikes on Cuba both from world leaders — including right-wing allies in Latin America.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html",
+          "originalTitle": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba",
+          "content": "Secretary of State Marco Rubio said on the call that the U.S. was still looking to strike a deal and could take further military action if there was no progress.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
+          "originalTitle": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+          "content": "Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Cuba backlash puts distance between US and European allies",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Cuba backlash puts distance between US and European allies",
+          "content": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Leaders of Sikh Temple Say Shooting Stemmed From a Rivalry",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/29/us/skih-temple-shooting-california.html",
+          "originalTitle": "Leaders of Sikh Temple Say Shooting Stemmed From a Rivalry",
+          "content": "The leaders of the temple in Northern California added that its members had no connection to the attack this week, which killed one and wounded five others.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+          "content": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-30",
+  "generatedAtKst": "2026. 12. 30. AM 11:20",
+  "sources": [
+    "NYT",
+    "BBC"
+  ]
+}
