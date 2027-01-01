@@ -1,0 +1,107 @@
+{
+  "title": "2027-01-01 국제 정세 브리핑",
+  "overallSummary": "아직 AI 요약 API 키가 설정되지 않아, 신뢰 가능한 원문 기사 후보 목록만 정리했습니다. GitHub Secrets에 GROQ_API_KEY를 추가하면 다음 실행부터 한국어 요약과 영향 분석이 자동 생성됩니다.",
+  "sections": [
+    {
+      "heading": "🗞️ 원문 기사 후보",
+      "items": [
+        {
+          "title": "As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html",
+          "originalTitle": "As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to",
+          "content": "The war has divided the party and was seen as a major liability in the midterm elections. Tensions are rising anew amid uncertainty about the president’s next move.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+          "originalTitle": "Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control",
+          "content": "The board met on New Year’s Eve in a rush to advance four of President Trump’s pet projects before Democrats take control of Congress on Sunday.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "At least 60 dead after avalanche buries Kashmir village",
+          "importance": 4,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "At least 60 dead after avalanche buries Kashmir village",
+          "content": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+          "originalTitle": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+          "content": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Will I get the £100 energy payment and when will I receive it?",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Will I get the £100 energy payment and when will I receive it?",
+          "content": "Here is what you need to know about the payment that millions will receive from January.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Four things to consider as energy prices soar",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Four things to consider as energy prices soar",
+          "content": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+          "originalTitle": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+          "content": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Newsom Opts California Into Trump’s Federal School Choice Program",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html",
+          "originalTitle": "Newsom Opts California Into Trump’s Federal School Choice Program",
+          "content": "Several other Democratic governors have signed up for the program, which has divided the party. The federal scholarships will allow families to use taxpayer dollars for private schools, among other options.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+          "importance": 3,
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+          "content": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/31/us/organ-transplants-tourism-foreign.html",
+          "originalTitle": "N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients",
+          "content": "Montefiore Medical Center agreed to provide transplants to people from Abu Dhabi and negotiated other deals with Middle Eastern nations, a congressional report found.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        }
+      ]
+    }
+  ],
+  "date": "2027-01-01",
+  "generatedAtKst": "2027. 1. 1. AM 11:19",
+  "sources": [
+    "NYT",
+    "BBC"
+  ]
+}
