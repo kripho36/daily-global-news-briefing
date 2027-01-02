@@ -1,0 +1,106 @@
+{
+  "title": "2027-01-02 국제 정세 브리핑",
+  "overallSummary": "아직 AI 요약 API 키가 설정되지 않아, 신뢰 가능한 원문 기사 후보 목록만 정리했습니다. GitHub Secrets에 GROQ_API_KEY를 추가하면 다음 실행부터 한국어 요약과 영향 분석이 자동 생성됩니다.",
+  "sections": [
+    {
+      "heading": "🗞️ 원문 기사 후보",
+      "items": [
+        {
+          "title": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html",
+          "originalTitle": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
+          "content": "The new prime minister said the attack aimed at “inflicting significant, long-term damage.” He also suggested that the campaign could be a “prolonged effort.”",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "The incoming chair of the Senate Armed Services Committee criticizes the strikes.",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes",
+          "originalTitle": "The incoming chair of the Senate Armed Services Committee criticizes the strikes.",
+          "content": "AI 요약을 사용하려면 GitHub Secrets에 GROQ_API_KEY를 설정하세요.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Intelligence cited by Trump involved lethal plotting against U.S. officials.",
+          "importance": 4,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/intelligence-cited-by-trump-involved-lethal-plotting-against-us-officials",
+          "originalTitle": "Intelligence cited by Trump involved lethal plotting against U.S. officials.",
+          "content": "AI 요약을 사용하려면 GitHub Secrets에 GROQ_API_KEY를 설정하세요.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Khanna calls for impeachment articles against Trump.",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
+          "originalTitle": "Khanna calls for impeachment articles against Trump.",
+          "content": "AI 요약을 사용하려면 GitHub Secrets에 GROQ_API_KEY를 설정하세요.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Hours ago, the de facto Saudi leader tried to stop Trump from resuming major strikes.",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hours-ago-the-de-facto-saudi-leader-tried-to-stop-trump-from-resuming-major-strikes",
+          "originalTitle": "Hours ago, the de facto Saudi leader tried to stop Trump from resuming major strikes.",
+          "content": "AI 요약을 사용하려면 GitHub Secrets에 GROQ_API_KEY를 설정하세요.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Congressional leaders were briefed before the attacks.",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/two-top-senate-democrats-say-they-were-briefed-by-the-trump-administration",
+          "originalTitle": "Congressional leaders were briefed before the attacks.",
+          "content": "AI 요약을 사용하려면 GitHub Secrets에 GROQ_API_KEY를 설정하세요.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Police and bomb disposal teams scour sites in Israel.",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/police-and-bomb-disposal-teams-scour-sites-in-israel",
+          "originalTitle": "Police and bomb disposal teams scour sites in Israel.",
+          "content": "AI 요약을 사용하려면 GitHub Secrets에 GROQ_API_KEY를 설정하세요.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
+          "originalTitle": "Inside Ukraine’s Largest Counteroffensive of the Year",
+          "content": "Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Lebanon’s prime minister calls for ‘reason to prevail.’",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/lebanons-prime-minister-calls-for-reason-to-prevail",
+          "originalTitle": "Lebanon’s prime minister calls for ‘reason to prevail.’",
+          "content": "AI 요약을 사용하려면 GitHub Secrets에 GROQ_API_KEY를 설정하세요.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        },
+        {
+          "title": "Kuwait says it is intercepting missile attacks from Iran.",
+          "importance": 3,
+          "source": "NYT",
+          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
+          "originalTitle": "Kuwait says it is intercepting missile attacks from Iran.",
+          "content": "AI 요약을 사용하려면 GitHub Secrets에 GROQ_API_KEY를 설정하세요.",
+          "impact": "원문 확인이 필요합니다. 현재 파일은 API 키가 없을 때 생성되는 임시 목록입니다."
+        }
+      ]
+    }
+  ],
+  "date": "2027-01-02",
+  "generatedAtKst": "2027. 1. 2. AM 11:20",
+  "sources": [
+    "NYT"
+  ]
+}
